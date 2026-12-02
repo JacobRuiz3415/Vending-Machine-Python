@@ -42,6 +42,8 @@ def outputHistory():
     f = open("history", "w")
     f.write(I1.show())
 
+
+#testing
 I1 = item("soda", 3.44, 4)
 print(I1.show())
 # I1.sold()
