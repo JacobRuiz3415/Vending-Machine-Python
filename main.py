@@ -7,8 +7,10 @@ print("Hello User")
 historyStack = Stack()
 itemList = []
 
-def selectItem():
-    pass
+def selectItem(item):
+    for i in itemList:
+        if i == item:
+            print()
 
 def displayItems():
     for i in itemList:
@@ -17,6 +19,7 @@ def displayItems():
 def displayOptions():
     pass
 
+#need to fix item if sold out
 def buyingItem(product):
     product.sold(1)
     historyStack.push(f'{product.getName()} was sold for {product.getPrice()}')
