@@ -7,10 +7,14 @@ print("Hello User")
 historyStack = Stack()
 itemList = []
 
+#searching and select
 def selectItem(item):
     for i in itemList:
         if i == item:
-            print()
+            return i
+
+    return -1
+
 
 def displayItems():
     for i in itemList:
@@ -19,7 +23,8 @@ def displayItems():
 def displayOptions():
     pass
 
-#need to fix item if sold out
+# need to fix item if sold out
+# need to make the method for the list
 def buyingItem(product):
     product.sold(1)
     historyStack.push(f'{product.getName()} was sold for {product.getPrice()}')
@@ -53,9 +58,10 @@ print(I1.show())
 buyingItem(I1)
 print(I1.show())
 print(historyStack.pop())
-#testing output to a file
+# testing output to a file
 f = open("history", "w")
-f.write(I1.show())
+f.write(I1.show() + "\n")
+f.write(historyStack.pop() + "\n")
 
 #read the file
 f = open("history")
