@@ -7,3 +7,6 @@ I have made a vending Machine program in Python
 - item class
 - plans to use a stack to record and output vending history. It outputs each transaction as each item in the stack is popped.
 - plans to add a money system that stops the user if their money runs out
+
+# future feature
+- GUI via tinker
